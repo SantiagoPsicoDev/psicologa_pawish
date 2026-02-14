@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paula Donnadieu | Psicoterapia y Educación</title>
+    <style>
+        :root {
+            /* Paleta de colores: Rosa elegante y profesional */
+            --primary: #bc6c86; /* Rosa oscuro / Malva */
+            --secondary: #ebd4db; /* Rosa pálido para fondos */
+            --accent: #8b4a5f; /* Vino suave para textos importantes */
+            --text: #4a4a4a; /* Gris oscuro para lectura */
+            --white: #ffffff;
+            --bg-soft: #f9f4f6;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-soft);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Tipografía */
+        h1, h2, h3 {
+            color: var(--accent);
+            font-weight: 300; /* Letra fina y elegante */
+        }
+
+        /* Header / Hero */
+        header {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--white) 100%);
+            text-align: center;
+            padding: 3rem 1rem;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+            box-shadow: 0 4px 15px rgba(188, 108, 134, 0.1);
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--white);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 1rem;
+        }
+
+        .hero-title {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: var(--text);
+            font-style: italic;
+        }
+
+        /* Sección Frase Destacada (El Vínculo) */
+        .quote-section {
+            text-align: center;
+            padding: 2.5rem 1.5rem;
+            background-color: var(--white);
+            margin: 2rem 1rem;
+            border-radius: 20px;
+            border-left: 5px solid var(--primary);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .quote-text {
+            font-size: 1.4rem;
+            color: var(--accent);
+            font-family: serif; /* Toque clásico */
+            font-style: italic;
+        }
+
+        .butterfly-icon {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Contenido Principal */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 1rem;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+
+        .card h2 {
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        ul li::before {
+            content: "•";
+            color: var(--primary);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Galería pequeña */
+        .consultorio-gallery {
+            display: flex;
+            gap: 10px;
+            overflow-x: auto;
+            padding-bottom: 10px;
+        }
+
+        .consultorio-img {
+            width: 100%;
+            max-width: 250px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            flex-shrink: 0;
+        }
+
+        /* Botones de Contacto */
+        .btn-contact {
+            display: block;
+            background-color: var(--primary);
+            color: var(--white);
+            text-decoration: none;
+            text-align: center;
+            padding: 1rem;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: transform 0.2s;
+            box-shadow: 0 4px 10px rgba(188, 108, 134, 0.3);
+        }
+
+        .btn-contact:hover {
+            transform: translateY(-2px);
+            background-color: var(--accent);
+        }
+
+        .location-box {
+            background-color: #fdfdfd;
+            border: 1px solid #eee;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo_psicologa_pawish.jpeg" alt="Paula Donnadieu" class="profile-img">
+        
+        <h1 class="hero-title">Paula Donnadieu</h1>
+        <p class="hero-subtitle">Psicoterapia Psicoanalítica & Educación Emocional</p>
+        <p>🇲🇽 México | 🇺🇸 USA (Online)</p>
+    </header>
+
+    <section class="quote-section">
+        <span class="butterfly-icon">🦋</span> <p class="quote-text">“El vínculo que sostiene transforma”</p>
+        <p style="font-size: 0.9rem; color: #666; margin-top: 10px;">
+            Para mí es vital el vínculo que logro con mis pacientes y alumnos. Es ahí donde ocurren los cambios inimaginables.
+        </p>
+    </section>
+
+    <div class="container">
+
+        <article class="card">
+            <h2>📜 Información Profesional</h2>
+            <p>Me dedico a la <strong>clínica privada</strong> con un enfoque cálido y profesional.</p>
+            
+            <h3>Servicios</h3>
+            <ul>
+                <li>Atención a Niños, Adolescentes y Adultos.</li>
+                <li>Modalidad <strong>En línea</strong> y <strong>Presencial</strong>.</li>
+                <li>Psicoterapia psicoanalítica con enfoque relacional y vincular.</li>
+                <li>Educación emocional y Terapia de juego.</li>
+            </ul>
+
+            <h3>Enfoque Educativo</h3>
+            <p>Como maestra de preescolar, integro metodologías innovadoras:</p>
+            <ul>
+                <li>Metodología Inclusiva DUA (Diseño Universal para el Aprendizaje).</li>
+                <li>Aprendizaje basado en juegos.</li>
+                <li>Metodología IB.</li>
+                <li>Intervención psicopedagógica individualizada.</li>
+            </ul>
+        </article>
+
+        <article class="card">
+            <h2>🎓 Formación Académica</h2>
+            <ul>
+                <li><strong>Doctoranda en Psicoanálisis</strong></li>
+                <li>Maestra en Psicoterapia Psicoanalítica</li>
+                <li>Licenciada en Psicología</li>
+                <li>Licenciada en Educación Preescolar</li>
+            </ul>
+        </article>
+
+        <article class="card">
+            <h2>🛋️ El Espacio</h2>
+            <p style="margin-bottom: 1rem;">Un lugar seguro diseñado para el vínculo y la transformación.</p>
+            <div class="consultorio-gallery">
+                <img src="consultorio_psicologa_pawish.jpeg" alt="Consultorio foto 1" class="consultorio-img">
+                <img src="consultorio_psicologa_pawish2.jpeg" alt="Consultorio foto 2" class="consultorio-img">
+                <img src="consultorio_psicologa_pawish3.jpeg" alt="Consultorio foto 2" class="consultorio-img">
+                </div>
+        </article>
+
+        <article class="card">
+            <h2>📍 Contacto</h2>
+            
+            <div class="location-box">
+                <p><strong>Ubicación:</strong><br>
+                América 32, Colonia Parque San Andrés,<br>
+                Alcaldía Coyoacán, CP 04040, CDMX</p>
+                <a href="https://maps.google.com/?q=América+32,+Colonia+Parque+San+Andrés,+Coyoacán,+CDMX" target="_blank" style="color: var(--primary); text-decoration: underline;">Ver en Google Maps</a>
+            </div>
+
+            <a href="https://wa.me/525548425531" class="btn-contact">
+                💬 Agendar Cita (WhatsApp)
+            </a>
+            
+            <p style="text-align: center; margin-top: 10px;">📞 55 4842 5531</p>
+        </article>
+
+    </div>
+
+    <footer>
+        <p style="font-size: 0.7rem;">2026 @SantiagoPsicoDev | Autonomia Digital</p>
+    </footer>
+
+</body>
+</html>
